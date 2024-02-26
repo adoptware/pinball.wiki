@@ -45,3 +45,8 @@ and also you might need to set resultions from config files
 
  not from GUI
 
+## TODO
+
+Supporting debian-12 would help
+
+https://wayland.pages.freedesktop.org/weston/toc/running-weston.html
